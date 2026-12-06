@@ -18,4 +18,4 @@ Open `index.html` in a browser. For install and offline support, serve the folde
 - `index.html`: the whole app
 - `manifest.webmanifest`: name, colors and icons for installing
 - `sw.js`: lets the app open offline
-- `icon-192.png`, `icon-512.png`, `icon.svg`: app icons
+- `icon-192.png`, `icon-512.png`: app icons
